@@ -1,0 +1,5 @@
+project_id = "your-project-ref"
+
+# Elite Builders: the rack function checks who is signed in itself.
+[functions.rack]
+verify_jwt = false
